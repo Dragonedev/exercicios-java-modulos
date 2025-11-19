@@ -18,13 +18,13 @@ Exemplo: `Ex01CalculadoraSimples.java`, `Ex02MediaAlunos.java`, etc.
 |-----------|-----------|
 | `Ex01CalculadoraSimples` | Calcula operações básicas (**soma**, **subtração**, **multiplicação** e **divisão**) |
 | `Ex02MediaAlunos` | Calcula a média de notas de alunos e verifica a **aprovação** |
-| `Ex03ParOuImpar` | Verifica se um número é **par** ou **ímpar** |
-| `Ex04TrocaValores` | Realiza a **troca circular** entre três valores (A, B e C) |
-| `Ex05Aposentadoria` | Checa se a **idade** e o **tempo de contribuição** permitem aposentadoria |
-| `Ex06SalarioBonus` | Calcula salário com base em **bônus condicional** |
-| `Ex07ConversaoTemperatura` | Converte temperaturas entre **°C** (Celsius) e **°F** (Fahrenheit) |
+| `Ex03Fatorial` | 	Calcula o **fatorial** de um número |
+| `Ex04Tabuada` | Mostra a **tabuada** de um número |
+| `Ex05MaiorMenor` | Recebe uma lista de números e retorna o **maior** e o **menor** |
+| `Ex06ContadorPares` | Conta quantos números **pares** existem em uma sequência fornecida pelo usuário |
+| `Ex07SomaMatriz` | **Soma** os elementos de uma matriz e imprime o total |
 | `Ex08TranspostaMatriz` | Calcula e imprime a **transposta** de uma matriz |
-| `Ex09Tabuada` | Exibe a **tabuada** de um número informado pelo usuário |
+| `Ex09BuscaLinear` | **Procura** um número em um vetor e informa se foi **encontrado** |
 | `Ex10MenuOpcoes` | Cria um **menu com opções** (soma, média, fatorial, potência) usando métodos separados |
 
 ---
